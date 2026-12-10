@@ -1,0 +1,24 @@
+{
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "batch_size": 1,
+  "rows": [
+    {
+      "setting": "DDPM 100",
+      "latency_ms": 4747.332450002432,
+      "n_action_steps": 8,
+      "speedup": 1.0
+    },
+    {
+      "setting": "DDIM 20",
+      "latency_ms": 929.5514000114053,
+      "n_action_steps": 8,
+      "speedup": 5.107122048274236
+    },
+    {
+      "setting": "DDIM 10",
+      "latency_ms": 464.747999998508,
+      "n_action_steps": 8,
+      "speedup": 10.214852888054757
+    }
+  ]
+}
